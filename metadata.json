@@ -1,0 +1,6 @@
+{
+  "name": "銀髮族便攜放大鏡",
+  "description": "專為長輩與視力不佳者設計的高對比、高清晰度行動裝置網頁放大鏡，內建手電筒與畫面凍結功能。",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
